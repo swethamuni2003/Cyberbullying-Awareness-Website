@@ -1,0 +1,160 @@
+body {
+  font-family: 'Poppins', sans-serif;
+  margin: 0;
+  background: linear-gradient(135deg, #f7f8fc, #dfe9f3);
+  color: #333;
+}
+
+header {
+  background:
+    url("img\ 1.jpg") center/cover no-repeat;
+  background-blend-mode: overlay;
+  color: white;
+  text-align: center;
+  padding: 30px 30px; 
+  background-attachment: fixed;
+}
+
+header h1 {
+  font-size: 2.2em;
+  margin-bottom: 2px;
+  letter-spacing: 1px;
+}
+
+header h3 {
+  font-weight: 400;
+  font-size: 1.1em;
+}
+
+nav {
+  background-color: #222;
+  text-align: center;
+  padding: 10px 0;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  padding: 6px 18px;
+  display: inline-table;
+  transition: 0.3s;
+}
+
+nav a:hover {
+  background-color: #575757;
+  border-radius: 5px;
+}
+
+main {
+  display: flex;
+  gap: 20px;
+  padding: 20px;
+}
+article {
+  flex: 2;
+  background-color: rgb(207, 92, 92);
+  padding: 15px;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  color: white;
+}
+
+.float-img {
+  float: left;
+  width: 160px;
+  margin: 0 15px 10px 0;
+  border-radius: 10px;
+}
+
+/* 📚 LEFT SIDEBAR */
+.left-sidebar {
+  flex: 1;
+  background-color: #fff;
+  padding: 20px;
+  border-left: 5px solid #ff416c;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  transition: 0.3s;
+}
+
+.left-sidebar:hover {
+  transform: translateY(-4px);
+}
+
+.left-sidebar h3 {
+  color: #ff416c;
+  text-align: center;
+  margin-bottom: 15px;
+}
+
+.left-sidebar ul {
+  list-style-type: circle;
+  padding: 0;
+}
+
+.left-sidebar li {
+  background: #ffe6ea;
+  margin: 8px 0;
+  padding: 10px;
+  border-radius: 8px;
+  transition: 0.3s;
+}
+
+.left-sidebar li:hover {
+  background: #ffccd5;
+}
+
+/* 📦 RIGHT SIDEBAR */
+.right-sidebar {
+  flex: 1;
+  background-color: #fff;
+  padding: 20px;
+  border-right: 5px solid #ff416c;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  transition: 0.3s;
+}
+
+.right-sidebar:hover {
+  transform: translateY(-4px);
+}
+
+.right-sidebar h3 {
+  color: #ff416c;
+  text-align: center;
+  margin-bottom: 15px;
+}
+
+.right-sidebar a {
+  display: block;
+  text-decoration: none;
+  color: #333;
+  background: #ffe6ea;
+  padding: 10px;
+  border-radius: 8px;
+  margin: 8px 0;
+  transition: 0.3s;
+}
+
+.right-sidebar a:hover {
+  background: #ffccd5;
+  color: #000;
+}
+
+/* 🦶 FOOTER */
+footer {
+  background: linear-gradient(90deg, #ff4b2b, #ff416c);
+  color: white;
+  text-align: center;
+  padding: 15px;
+  margin-top: 20px;
+}
+
+@media (max-width: 900px) {
+  main {
+    flex-direction: column;
+  }
+  .left-sidebar, .right-sidebar {
+    border: none;
+  }
+}
